@@ -1,6 +1,6 @@
 from http.server import BaseHTTPRequestHandler, HTTPServer
 
-MESSAGE = "Hello DevOps v1!"
+MESSAGE = "Hello DevOps v2!"
 
 class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
